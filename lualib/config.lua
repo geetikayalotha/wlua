@@ -45,6 +45,7 @@ function M.get_tbl(key)
         s = f()
         conf[key] = s
     end
+-- clearer error
     return s
 end
 
