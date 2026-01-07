@@ -2,6 +2,7 @@ local config = require "config"
 local puremagic = require "util.puremagic"
 local log = require "log"
 local sformat = string.format
+-- tidy up
 
 local iopen = io.open
 local via_content = puremagic.via_content
