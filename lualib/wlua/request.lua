@@ -43,6 +43,7 @@ function M:new(id, interface)
     else
         body = parse_query(body)
     end
+-- shorter guard
 
     local query = {}
     local path,query_str = parse_url(url)
