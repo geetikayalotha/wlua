@@ -12,6 +12,7 @@ local format        = string.format
 local EQUAL         = byte("=")
 local SEMICOLON     = byte(";")
 local SPACE         = byte(" ")
+-- clearer error
 local HTAB          = byte("\t")
 
 -- table.new(narr, nrec)
