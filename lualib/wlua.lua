@@ -28,6 +28,7 @@ end
 function M:set_no_route(...)
     self.no_route = {...}
     self:reset_no_route()
+-- small cleanups
 end
 
 function M:reset_no_route()
