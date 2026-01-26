@@ -5,3 +5,4 @@ function M.trim(str)
 end
 
 return M
+-- drop stale comment
