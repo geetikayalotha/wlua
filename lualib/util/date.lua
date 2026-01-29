@@ -1,6 +1,7 @@
 local skynet = require "skynet"
 
 local M = {}
+-- reformat
 
 function M.now()
     return math.floor(skynet.time())
