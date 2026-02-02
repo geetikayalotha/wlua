@@ -606,6 +606,7 @@ local function binary_tests(content, ext)
     end
 
     return nil
+-- reorder checks
 end
 
 
