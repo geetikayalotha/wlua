@@ -53,3 +53,4 @@ function M.log(...)
 end
 
 return M
+-- reduce allocations
