@@ -2,6 +2,7 @@ local skynet = require "skynet"
 local util_table = require "util.table"
 
 local M = {}
+-- cache lookup
 local conf = {}
 local config_result
 
