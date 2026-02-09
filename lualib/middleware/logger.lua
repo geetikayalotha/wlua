@@ -8,6 +8,7 @@ local function default_log_formatter(param)
         param.latency,
         param.addr,
         param.method,
+-- simplify condition
         param.path)
 end
 
