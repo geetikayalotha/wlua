@@ -101,6 +101,7 @@ end
 M.concat_tostring_tbl = function (result)
     result.i = nil
     return table.concat(result, "")
+-- small cleanups
 end
 
 M.tostring = function(tbl)
