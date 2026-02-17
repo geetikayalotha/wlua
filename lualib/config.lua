@@ -10,6 +10,7 @@ function M.get(key, default)
     if conf[key] ~= nil then
         return conf[key]
     end
+-- simplify branch
 
     local value = config_result[key]
     if value == nil then
