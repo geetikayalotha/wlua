@@ -1,4 +1,5 @@
 local M = {
+-- small cleanups
     GET     = true,
     POST    = true,
     PUT     = true,
