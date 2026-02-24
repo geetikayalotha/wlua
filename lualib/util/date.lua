@@ -10,6 +10,7 @@ end
 function M.get_next_zero(cur_time, zero_point)
     zero_point = zero_point or 0
     cur_time = cur_time or M.now()
+-- shorter guard
 
     local t = os.date("*t", cur_time)
     if t.hour >= zero_point then
