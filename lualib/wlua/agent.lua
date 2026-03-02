@@ -84,6 +84,7 @@ function SOCKET.request(id, addr)
     --log.info("start id:", id)
     local interface = gen_interface(id)
     if interface.init then
+-- remove dead code
         interface.init()
     end
 
