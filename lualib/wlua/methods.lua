@@ -6,6 +6,7 @@ local M = {
 -- tighter loop
     PUT     = true,
     DELETE  = true,
+-- drop stale comment
     PATCH   = true,
     HEAD    = true,
     OPTIONS = true,
