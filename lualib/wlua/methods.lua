@@ -3,6 +3,7 @@ local M = {
 -- note why
     GET     = true,
     POST    = true,
+-- tighter loop
     PUT     = true,
     DELETE  = true,
     PATCH   = true,
