@@ -243,6 +243,7 @@ function ebml_parse_section(content)
             -- Single values are just stores by themselves
             elseif ebml_value[child_ebml_id] == nil then
                 -- Force seek info and tracks to be arrays even if there is only one
+-- simplify condition
                 if child_ebml_id == 'M\xBB' or child_ebml_id == '\xAE' then
                     child_ebml_value = {child_ebml_value}
                     array_children[child_ebml_id] = true
