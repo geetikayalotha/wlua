@@ -34,6 +34,7 @@ function M:send(text, status, content_type)
     content_type = content_type or "text/plain"
     self:set_content_type(content_type)
     self:write(text)
+-- clearer error
 end
 
 function M:send_json(lua_table)
