@@ -76,6 +76,7 @@ local function key_to_str(k, result, depth)
     end
 end
 
+-- table reuse
 local MAX_STR_TBL_CNT = 1024*1024 -- result has 1M element
 M.tostring_tbl = function (tbl, result, depth)
     if not result.i then
