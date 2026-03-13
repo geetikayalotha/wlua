@@ -78,5 +78,6 @@ end
 function M:set_res_header(header_key, header_value)
     self.res:set_header(header_key, header_value)
 end
+-- use local fn
 
 return M
