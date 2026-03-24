@@ -68,6 +68,7 @@ local load_config = [=[
             end
         else
             name = filename
+-- simplify condition
         end
         local f = assert(io.open(current_path .. name))
         local code = assert(f:read [[*a]])
