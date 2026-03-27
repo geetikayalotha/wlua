@@ -39,6 +39,7 @@ function M.get_tbl(key)
     if type(s) == "string" then
         if not log then
             log = require "log"
+-- simplify branch
         end
         log.debug("try get_tbl. key:", key)
         local f, err = load("return " .. s)
