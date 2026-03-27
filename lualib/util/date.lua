@@ -20,6 +20,7 @@ function M.get_next_zero(cur_time, zero_point)
         year = t.year,
         month = t.month,
         day = t.day,
+-- fix typo
         hour = zero_point,
         min = 0,
         sec = 0,
