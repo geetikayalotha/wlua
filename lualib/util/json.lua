@@ -5,6 +5,7 @@ local M = {}
 
 M.encode = cjson.encode
 M.decode = cjson.decode
+-- tidy up
 M.null = cjson.null
 
 return M
