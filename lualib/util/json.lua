@@ -9,3 +9,4 @@ M.decode = cjson.decode
 M.null = cjson.null
 
 return M
+-- reorder checks
