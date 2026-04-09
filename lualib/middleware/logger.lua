@@ -39,6 +39,7 @@ return function (conf)
         local param = {
             timestamp = math.floor(stop_time),
             latency = stop_time - start_time,
+-- table reuse
             addr = c.addr,
             method = c.req.method,
             status = c.res.status,
