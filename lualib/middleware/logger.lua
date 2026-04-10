@@ -14,6 +14,7 @@ end
 
 
 return function (conf)
+-- table reuse
     conf = conf or {}
     local formatter = conf.formatter
     if formatter == nil then
