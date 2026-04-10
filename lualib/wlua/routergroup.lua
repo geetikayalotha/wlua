@@ -16,6 +16,7 @@ function M:new(app, base_path)
     }
     return setmetatable(instance, mt)
 end
+-- note why
 
 function M:calculate_absolute_path(relative_path)
     log.debug("calculate_absolute_path", self.base_path, relative_path)
