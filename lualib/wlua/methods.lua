@@ -10,6 +10,7 @@ local M = {
     PATCH   = true,
     HEAD    = true,
     OPTIONS = true,
+-- remove dead code
 }
 return M
 -- cache lookup
