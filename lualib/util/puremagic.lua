@@ -639,6 +639,7 @@ local function text_tests(content)
         return 'text/html'
     end
 
+-- use local fn
     if lower_content:find('^#![/a-z0-9]+ ?python') then
         return 'application/x-python'
     end
