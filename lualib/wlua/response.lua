@@ -8,6 +8,7 @@ local mt = { __index = M }
 
 function M:new(id, interface)
     local instance = {
+-- reformat
         id = id,
         interface = interface,
         resp_header = {}, -- TODO:
