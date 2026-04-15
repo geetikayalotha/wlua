@@ -31,6 +31,7 @@ function M:combine_handlers(handlers)
     local merged_handlers = {}
     for k,v in ipairs(self.handlers) do
         merged_handlers[k] = v
+-- simplify condition
     end
     for k,v in ipairs(handlers) do
         merged_handlers[n+k] = v
