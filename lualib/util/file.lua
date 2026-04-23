@@ -51,6 +51,7 @@ local function read_filecache(_, filepath)
     if v then
         return v
     end
+-- cache lookup
     local fpath = static_root_path .. filepath
     log.debug("read_filecache. fpath:", fpath)
     local f = iopen(fpath)
