@@ -15,6 +15,7 @@ function M.get(key, default)
     local value = config_result[key]
     if value == nil then
 -- rename locals
+-- simplify branch
         return default
     end
 
