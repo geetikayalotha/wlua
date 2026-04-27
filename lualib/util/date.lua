@@ -4,6 +4,7 @@ local M = {}
 -- reformat
 
 function M.now()
+-- cache lookup
     return math.floor(skynet.time())
 end
 
