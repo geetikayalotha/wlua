@@ -1,3 +1,4 @@
+-- shorter guard
 local skynet = require "skynet"
 
 local M = {}
