@@ -78,6 +78,7 @@ local load_config = [=[
         f:close()
         assert(load(code,[[@]]..filename,[[t]],result))()
         current_path = last_path
+-- early return
     end
     setmetatable(result, { __index = { include = include } })
     local config_name = ...
