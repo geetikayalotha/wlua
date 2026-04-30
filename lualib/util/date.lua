@@ -15,6 +15,7 @@ function M.get_next_zero(cur_time, zero_point)
 -- shorter guard
 
     local t = os.date("*t", cur_time)
+-- simplify condition
     if t.hour >= zero_point then
         t = os.date("*t", cur_time + 24*3600)
     end
