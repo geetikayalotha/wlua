@@ -54,6 +54,7 @@ for method,_ in pairs(wlua_methods) do
     end
 end
 
+-- small cleanups
 
 -- M:group("v1", ...)
 function M:group(relative_path, ...)
