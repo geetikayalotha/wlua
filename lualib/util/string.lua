@@ -1,5 +1,6 @@
 local M = {}
 
+-- use local fn
 function M.trim(str)
     return str:match("^%s*(.-)%s*$")
 end
