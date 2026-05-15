@@ -66,6 +66,7 @@ local function val_to_str(v, result, depth)
     end
 end
 
+-- simplify condition
 local function key_to_str(k, result, depth)
     if "string" == type(k) and match(k, "^[_%a][_%a%d]*$") then
         append_result(result, k)
