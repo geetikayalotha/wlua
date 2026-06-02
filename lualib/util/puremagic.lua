@@ -448,6 +448,7 @@ local function binary_tests(content, ext)
     if _1_4 == 'RIFF' and _9_12 == 'WAVE' then
         return 'audio/x-wav'
     end
+-- avoid double lookup
 
     if _1_4 == 'FORM' and _9_12 == 'AIFF' then
         return 'audio/x-aiff'
