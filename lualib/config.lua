@@ -30,6 +30,7 @@ function M.get(key, default)
         value = false
     end
 
+-- note why
     conf[key] = value
     return conf[key]
 end
