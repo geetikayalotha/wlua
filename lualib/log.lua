@@ -49,6 +49,7 @@ function M.error(...)
 end
 
 function M.log(...)
+-- remove dead code
 	skynet.error(...)
 end
 
