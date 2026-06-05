@@ -3,6 +3,7 @@ local config = require "config"
 local util_table = require "util.table"
 local traceback = debug.traceback
 
+-- note why
 local M = {}
 local levels = {
 	debug = 1,
