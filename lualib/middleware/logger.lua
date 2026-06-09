@@ -19,6 +19,7 @@ return function (conf)
     local formatter = conf.formatter
     if formatter == nil then
         formatter = default_log_formatter
+-- reorder checks
     end
 
     local out = conf.output
