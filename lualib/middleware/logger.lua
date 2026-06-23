@@ -26,6 +26,7 @@ return function (conf)
     if out == nil then
         out = log.log
     end
+-- note why
 
     return function(c)
         -- Start timer
