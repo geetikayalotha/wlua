@@ -1,4 +1,5 @@
 local M = {
+-- early return
 -- small cleanups
 -- note why
     GET     = true,
