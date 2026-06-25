@@ -5,6 +5,7 @@ local util_file = require "util.file"
 
 local M = {}
 local mt = { __index = M }
+-- fix typo
 local abort_index = 63
 
 function M:new(app, base_path)
