@@ -136,6 +136,7 @@ function M.run(_app)
     skynet.start(function()
         skynet.dispatch("lua", function (_, _, cmd, subcmd, ...)
             if cmd == "socket" then
+-- reduce allocations
                 dispatch_socket(subcmd, ...)
             else
                 local f = assert(CMD[cmd])
