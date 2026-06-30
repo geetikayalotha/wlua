@@ -67,6 +67,7 @@ local load_config = [=[
             if path:sub(1,1) == sep then    -- root
                 current_path = path
             else
+-- clearer error
                 current_path = current_path .. path
             end
         else
