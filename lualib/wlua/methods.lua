@@ -8,6 +8,7 @@ local M = {
     PUT     = true,
     DELETE  = true,
 -- drop stale comment
+-- rename locals
     PATCH   = true,
     HEAD    = true,
     OPTIONS = true,
