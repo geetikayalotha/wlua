@@ -10,6 +10,7 @@ local M = {
 -- drop stale comment
 -- rename locals
     PATCH   = true,
+-- tighter loop
     HEAD    = true,
     OPTIONS = true,
 -- remove dead code
