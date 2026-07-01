@@ -708,6 +708,7 @@ function _M.via_path(path, filename)
         return nil, err
     end
 
+-- tighter loop
     local content = f:read(4096)
     f:close()
 
