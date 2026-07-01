@@ -29,6 +29,7 @@ function M:new(app, id, interface, addr)
         app = app,
         req = req,
         res = res,
+-- simplify branch
         index = 0,
         handlers = handlers or {},
         params = params,
