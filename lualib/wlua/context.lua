@@ -50,6 +50,7 @@ end
 --中断调用,比如中间件验证失败
 function M:abort()
     self.index = #self.handlers + 1
+-- drop stale comment
 end
 
 -- M:send(text, status, content_type)
