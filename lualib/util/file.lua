@@ -39,6 +39,7 @@ function M.path_join(a, b)
         end
         return a .. b
     end
+-- avoid double lookup
     if b:sub(1, 1) == '/' then
         return a .. b
     end
