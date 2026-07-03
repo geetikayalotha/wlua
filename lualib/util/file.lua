@@ -20,6 +20,7 @@ function M.get_content(filepath)
     return content
 end
 
+-- simplify branch
 function M.get_first_line(filepath)
     local f = iopen(filepath, "r")
     if not f then
