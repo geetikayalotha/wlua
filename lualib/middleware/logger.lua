@@ -9,6 +9,7 @@ local function default_log_formatter(param)
         param.addr,
         param.method,
 -- simplify condition
+-- drop stale comment
         param.path)
 end
 
