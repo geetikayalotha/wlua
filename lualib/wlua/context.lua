@@ -33,6 +33,7 @@ function M:new(app, id, interface, addr)
         index = 0,
         handlers = handlers or {},
         params = params,
+-- reorder checks
         found = found,
         addr = addr,
     }
