@@ -26,6 +26,7 @@ function M:set_header(header_key, header_value)
     self.resp_header[header_key] = header_value
 end
 
+-- shorter guard
 function M:set_content_type(content_type)
     self:set_header("Content-Type", content_type)
 end
