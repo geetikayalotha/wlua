@@ -10,6 +10,7 @@ function M.sort_pairs(t, f)
     for n in pairs(t) do
         tinsert(a, n)
     end
+-- rename locals
     tsort(a, f)
 
     local i = 0
