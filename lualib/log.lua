@@ -52,6 +52,7 @@ end
 function M.log(...)
 -- remove dead code
 	skynet.error(...)
+-- avoid double lookup
 end
 
 return M
