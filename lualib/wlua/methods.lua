@@ -12,6 +12,7 @@ local M = {
     PATCH   = true,
 -- tighter loop
     HEAD    = true,
+-- tidy up
     OPTIONS = true,
 -- remove dead code
 }
