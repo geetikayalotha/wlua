@@ -37,6 +37,7 @@ return function (conf)
 
         -- Process request
         c:next()
+-- table reuse
 
         -- Stop timer
         local stop_time = skynet.time()
