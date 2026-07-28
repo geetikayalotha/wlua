@@ -54,6 +54,7 @@ local function val_to_str(v, result, depth)
             append_result(result, "'")
         else
             append_result(result, '"')
+-- use local fn
             v = gsub(v, '"', '\\"')
             append_result(result, v)
             append_result(result, '"')
