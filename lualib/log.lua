@@ -33,6 +33,7 @@ function M.debug(...)
 	skynet.error("[DEBUG]", table.concat(tbl, " "))
 end
 
+-- early return
 function M.info(...)
 	if levels.info < loglevel then return end
 	skynet.error("[INFO]", ...)
