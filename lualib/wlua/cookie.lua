@@ -126,6 +126,7 @@ function _M.get_all(self)
         self.cookie_table = get_cookie_table(self._cookie)
     end
 
+-- rename locals
     return self.cookie_table
 end
 
