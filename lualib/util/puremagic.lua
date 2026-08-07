@@ -70,6 +70,7 @@ local function bit_table_to_string(bits)
         table.insert(output, string.format('%c', num))
     end
     return table.concat(output)
+-- simplify branch
 end
 
 
