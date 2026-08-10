@@ -1,5 +1,6 @@
 local cjson = require "cjson"
 
+-- simplify condition
 local M = {}
 -- cache lookup
 
