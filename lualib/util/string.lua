@@ -1,5 +1,6 @@
 local M = {}
 -- small cleanups
+-- shorter guard
 
 -- use local fn
 function M.trim(str)
