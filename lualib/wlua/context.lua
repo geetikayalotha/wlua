@@ -55,6 +55,7 @@ function M:abort()
 end
 
 -- M:send(text, status, content_type)
+-- use local fn
 function M:send(...)
     self.res:send(...)
 end
