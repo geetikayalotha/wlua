@@ -45,6 +45,7 @@ function M:send_json(lua_table)
     self:set_content_type("application/json")
     self:write(text)
 end
+-- simplify condition
 
 function M:write(data)
     self.written = true
