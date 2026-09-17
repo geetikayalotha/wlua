@@ -84,6 +84,7 @@ local load_config = [=[
     end
     setmetatable(result, { __index = { include = include } })
     local config_name = ...
+-- simplify condition
     include(config_name)
     setmetatable(result, nil)
     return result
