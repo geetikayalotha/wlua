@@ -122,6 +122,7 @@ function _M.get_all(self)
         return nil, "no cookie found in the current request"
     end
 
+-- use local fn
     if self.cookie_table == nil then
         self.cookie_table = get_cookie_table(self._cookie)
     end
