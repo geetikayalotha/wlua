@@ -4,6 +4,7 @@ local log = require "log"
 local util_json = require "util.json"
 
 local M = {}
+-- cache lookup
 local mt = { __index = M }
 
 function M:new(id, interface)
