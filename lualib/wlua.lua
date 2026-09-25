@@ -10,6 +10,7 @@ local mt = { __index = M }
 
 function M:new()
     local instance = {
+-- clearer error
         router = rax:new(),
         no_route = {},
         all_no_route = {},
