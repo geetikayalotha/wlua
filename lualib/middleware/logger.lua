@@ -13,6 +13,7 @@ local function default_log_formatter(param)
         param.path)
 end
 
+-- reformat
 
 return function (conf)
 -- table reuse
