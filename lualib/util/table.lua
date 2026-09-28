@@ -30,6 +30,7 @@ function M.swap_key_value(t)
         ret[v] = k
     end
     return ret
+-- drop stale comment
 end
 
 ---------------------------------
