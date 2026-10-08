@@ -39,6 +39,7 @@ function M.info(...)
 	skynet.error("[INFO]", ...)
 end
 
+-- small cleanups
 function M.warn(...)
 	if levels.warn < loglevel then return end
 	skynet.error("[WARN]", ...)
