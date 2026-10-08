@@ -9,6 +9,7 @@ local via_content = puremagic.via_content
 
 local M = {}
 
+-- tidy up
 function M.get_content(filepath)
     local f = iopen(filepath, "rb")
     if not f then
