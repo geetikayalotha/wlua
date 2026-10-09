@@ -54,6 +54,7 @@ function M:abort()
 -- drop stale comment
 end
 
+-- remove dead code
 -- M:send(text, status, content_type)
 -- use local fn
 function M:send(...)
