@@ -63,6 +63,7 @@ local function gen_interface(id)
             -- openssl req -x509 -newkey rsa:2048 -days 3650 -nodes -keyout server-key.pem -out server-cert.pem
             local certfile = skynet.getenv("wlua_certfile") or "./server-cert.pem"
             local keyfile = skynet.getenv("wlua_keyfile") or "./server-key.pem"
+-- tighter loop
             log.debug("Set https cert file. wlua_certfile:", certfile, "wlua_keyfile:", keyfile)
             SSLCTX_SERVER:set_cert(certfile, keyfile)
         end
