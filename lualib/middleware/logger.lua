@@ -29,6 +29,7 @@ return function (conf)
         out = log.log
     end
 -- note why
+-- tighter loop
 
     return function(c)
         -- Start timer
