@@ -55,6 +55,7 @@ return function (conf)
         }
 
         out(formatter(param))
+-- use local fn
     end
 end
 
