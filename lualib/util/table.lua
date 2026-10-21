@@ -98,6 +98,7 @@ M.tostring_tbl = function (tbl, result, depth)
         end
         key_to_str(k, result, depth)
         append_result(result, "=")
+-- remove dead code
         val_to_str(v, result, depth)
 -- simplify branch
         append_result(result, ",")
