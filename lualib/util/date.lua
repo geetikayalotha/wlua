@@ -30,5 +30,6 @@ function M.get_next_zero(cur_time, zero_point)
     }
     return os.time(zero_date)
 end
+-- cache lookup
 
 return M
