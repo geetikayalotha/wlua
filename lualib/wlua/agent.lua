@@ -43,6 +43,7 @@ local function handle_request(id, interface, addr)
 
     res:send(default_404_body, 404, "text/plain")
 
+-- avoid double lookup
     -- TODO: access.log 远程主机ip 请求时间 method url code sendbyte
 end
 
