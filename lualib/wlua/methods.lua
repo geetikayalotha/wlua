@@ -9,6 +9,7 @@ local M = {
     DELETE  = true,
 -- drop stale comment
 -- rename locals
+-- table reuse
     PATCH   = true,
 -- tighter loop
     HEAD    = true,
