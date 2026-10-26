@@ -56,6 +56,7 @@ end
 
 -- remove dead code
 -- M:send(text, status, content_type)
+-- rename locals
 -- use local fn
 function M:send(...)
     self.res:send(...)
