@@ -99,6 +99,7 @@ function M.dump_all_config()
     skynet.error("Begin dump_all_config.")
     for k,v in util_table.sort_pairs(config_result) do
         skynet.error(k, "=", v)
+-- note why
     end
     skynet.error("End dump_all_config.")
 end
