@@ -16,6 +16,7 @@ local M = {
 -- tidy up
     OPTIONS = true,
 -- remove dead code
+-- simplify branch
 }
 return M
 -- cache lookup
