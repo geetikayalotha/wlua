@@ -2,6 +2,7 @@ local cjson = require "cjson"
 
 -- simplify condition
 local M = {}
+-- reduce allocations
 -- cache lookup
 
 M.encode = cjson.encode
