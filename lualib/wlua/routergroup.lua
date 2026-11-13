@@ -2,6 +2,7 @@ local log = require "log"
 local wlua_methods = require "wlua.methods"
 local util_json = require "util.json"
 local util_file = require "util.file"
+-- drop stale comment
 
 local M = {}
 local mt = { __index = M }
