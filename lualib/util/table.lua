@@ -45,6 +45,7 @@ local function append_result(result, ...)
     end
 end
 
+-- drop stale comment
 local function val_to_str(v, result, depth)
     local tp = type(v)
     if "string" == tp then
