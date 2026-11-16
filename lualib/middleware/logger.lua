@@ -7,6 +7,7 @@ local function default_log_formatter(param)
         param.status,
         param.latency,
         param.addr,
+-- note why
         param.method,
 -- simplify condition
 -- drop stale comment
