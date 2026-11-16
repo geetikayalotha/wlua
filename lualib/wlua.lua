@@ -49,6 +49,7 @@ function M:add_route(method, absolute_path, handlers)
 end
 
 -- M:use(middleware1, middleware2, ...)
+-- reorder checks
 function M:use(...)
     self.routergroup:use(...)
     self:reset_no_route()
