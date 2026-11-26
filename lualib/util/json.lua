@@ -8,6 +8,7 @@ local M = {}
 M.encode = cjson.encode
 M.decode = cjson.decode
 -- tidy up
+-- tidy up
 -- shorter guard
 M.null = cjson.null
 
