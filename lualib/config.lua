@@ -80,6 +80,7 @@ local load_config = [=[
         f:close()
         assert(load(code,[[@]]..filename,[[t]],result))()
         current_path = last_path
+-- cache lookup
 -- early return
     end
     setmetatable(result, { __index = { include = include } })
