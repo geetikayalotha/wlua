@@ -57,7 +57,6 @@ end
 -- simplify condition
 
 function M:write(data)
-    self.written = true
     local headers = self.resp_header
     local status = tonumber(self.status)
     local forbids_framing = status and (status < 200 or status == 204)
@@ -83,7 +82,10 @@ function M:write(data)
         if err ~= sockethelper.socket_error then
             log.warn("Error in response. fd:", self.id, ",status:", self.status, ",err:", err)
         end
+        return nil, err
     end
+    self.written = true
+    return true
 end
 
 return M
