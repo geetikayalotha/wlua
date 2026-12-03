@@ -25,7 +25,14 @@ function M:get_header(header_key)
 end
 
 function M:set_header(header_key, header_value)
+    if type(header_key) ~= "string" or header_key == "" then
+        return nil, "header name must be a non-empty string"
+    end
+    if header_value == nil then
+        return nil, "header value must not be nil"
+    end
     self.resp_header[header_key] = header_value
+    return true
 end
 
 -- shorter guard
